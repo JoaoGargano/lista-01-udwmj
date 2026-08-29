@@ -1,0 +1,136 @@
+﻿/* =============================
+   Reset e configuracoes gerais
+   ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =============================
+   Calculadora - container
+   ============================= */
+.calculator {
+  background: #1e1e2e;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  width: 320px;
+}
+
+/* =============================
+   Display
+   ============================= */
+.display {
+  background: #12121f;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+#expression {
+  color: #6c6c8a;
+  font-size: 14px;
+  min-height: 20px;
+  word-break: break-all;
+  text-align: right;
+}
+
+#result {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 300;
+  word-break: break-all;
+  text-align: right;
+  transition: font-size 0.2s;
+}
+
+/* =============================
+   Grade de botoes
+   ============================= */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* =============================
+   Botoes - estilos base
+   ============================= */
+.btn {
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 18px 0;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+  user-select: none;
+}
+
+.btn:active {
+  transform: scale(0.93);
+}
+
+/* Numeros */
+.btn-number {
+  background: #2a2a3e;
+  color: #e0e0f0;
+}
+
+.btn-number:hover {
+  background: #34344e;
+}
+
+/* Operadores */
+.btn-operator {
+  background: #252540;
+  color: #a78bfa;
+}
+
+.btn-operator:hover {
+  background: #2e2e58;
+}
+
+/* Limpar */
+.btn-clear {
+  background: #3a2a4e;
+  color: #c084fc;
+}
+
+.btn-clear:hover {
+  background: #4a3a62;
+}
+
+/* Igual */
+.btn-equal {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  color: #ffffff;
+  font-size: 22px;
+}
+
+.btn-equal:hover {
+  opacity: 0.9;
+}
+
+/* Botao 0 ocupa 2 colunas */
+.btn-zero {
+  grid-column: span 2;
+  text-align: left;
+  padding-left: 24px;
+}
